@@ -6,7 +6,7 @@
 
 `AFBC` 全称为 `Arm FrameBuffer Compression`, 是一种减少总线带宽的有效手段.
 
-有关于 `AFBC` 的介绍有其他文章写得挺好的, 这里就不再赘述, [https://community.arm.com/management/archive/cn/b/blog/posts/afbc-astc](https://community.arm.com/management/archive/cn/b/blog/posts/afbc-astc), 本文还是讲解一下技术背后的逻辑实现.
+有关于 `AFBC` 的介绍有其他文章写得挺好的, 这里就不再赘述, [雷军说的AFBC+ASTC到底是什么?如何节能](https://community.arm.com/management/archive/cn/b/blog/posts/afbc-astc), 本文还是讲解一下技术背后的逻辑实现.
 
 ## 使用高效
 
